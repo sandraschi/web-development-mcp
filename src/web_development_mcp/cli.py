@@ -24,7 +24,7 @@ EXAMPLES:
   web-development-mcp --stdio
 
   # Run HTTP server for web clients
-  web-development-mcp --http --host 0.0.0.0 --port 8001
+  web-development-mcp --http --host 127.0.0.1 --port 8001
 
   # Install Claude Desktop configuration
   web-development-mcp --install-config
