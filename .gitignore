@@ -100,3 +100,7 @@ native/gen/
 *.sqlite3
 *.db*
 
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
